@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1024px;
+    height: 1024px;
+    overflow: hidden;
+    background: #f5f0e4;
+    color: #161513;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .masthead {
+    border-top: 6px solid #161513;
+    border-bottom: 3px solid #161513;
+    padding: 14px 0 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .masthead h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .date-box {
+    text-align: right;
+  }
+  .date-box .day {
+    font-size: 24px;
+    font-weight: 900;
+    color: #b91c1c;
+    letter-spacing: 0.04em;
+  }
+  .date-box .sub {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #57534e;
+  }
+  .grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    grid-template-rows: 1.15fr 1fr 0.9fr;
+    gap: 18px;
+  }
+  .card {
+    background: #ffffff;
+    border: 2px solid #d6cfc2;
+    border-radius: 14px;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .card.lead {
+    background: #181715;
+    color: #faf7f0;
+    border-color: #181715;
+  }
+  .card.lead .body { color: #d6d3cb; }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .tag.red { color: #ef4444; }
+  .tag.blue { color: #1d4ed8; }
+  .tag.amber { color: #b45309; }
+  .tag.teal { color: #0f766e; }
+  .tag.slate { color: #475569; }
+  .title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    line-height: 1.18;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .card.lead .title { font-size: 33px; }
+  .body {
+    font-size: 16px;
+    line-height: 1.38;
+    color: #44403c;
+    font-weight: 500;
+  }
+  .stat {
+    margin-top: 12px;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 5px 10px;
+    border-radius: 7px;
+    background: rgba(185, 28, 28, 0.12);
+    color: #b91c1c;
+    align-self: flex-start;
+  }
+  .card.lead .stat {
+    background: rgba(239, 68, 68, 0.22);
+    color: #fca5a5;
+  }
+  .stat.blue { background: #dbeafe; color: #1e40af; }
+  .stat.amber { background: #fef3c7; color: #92400e; }
+  .stat.teal { background: #ccfbf1; color: #115e59; }
+  .stat.slate { background: #e2e8f0; color: #334155; }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: #57534e;
+    border-top: 2px solid #d6cfc2;
+    padding-top: 10px;
+  }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div>
+      <h1>WORLD IN ONE FRAME</h1>
+    </div>
+    <div class="date-box">
+      <div class="day">FRIDAY, 27 NOV 2026</div>
+      <div class="sub">Global Daily Dispatch</div>
+    </div>
+  </header>
+
+  <main class="grid">
+    <article class="card lead">
+      <div>
+        <div class="tag red">● MIDDLE EAST · SECURITY</div>
+        <div class="title">Kuwait Drone Strike Kills Two Italian Defense Technicians</div>
+        <p class="body">Two Rheinmetall air-defense specialists died in Kuwait. Italian and Kuwaiti officials cited an Iranian-made drone; Tehran denied involvement.</p>
+      </div>
+      <div class="stat">GULF TENSIONS ESCALATE</div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="tag blue">● EUROPE · CENTRAL BANK</div>
+        <div class="title">De Cos Tapped to Lead the ECB</div>
+        <p class="body">European leaders selected Spain's Pablo Hernández de Cos as the next European Central Bank President amid EU budget talks.</p>
+      </div>
+      <div class="stat blue">EUROZONE LEADERSHIP</div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="tag amber">● GLOBAL TRADE · TARIFFS</div>
+        <div class="title">Major Economies Push Back on New U.S. Tariffs</div>
+        <p class="body">Trading partners rejected Washington's excess-capacity rationale as USTR outlined country-specific import caps up to 18%+.</p>
+      </div>
+      <div class="stat amber">TRADE FRICTION</div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="tag slate">● UNITED KINGDOM · DEFENSE</div>
+        <div class="title">UK Contacts 100,000 Veterans on Readiness</div>
+        <p class="body">Britain began surveying reserve availability among roughly 100,000 military veterans in response to heightened global security risks.</p>
+      </div>
+      <div class="stat slate">100K RESERVES SURVEYED</div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="tag teal">● DR CONGO · PUBLIC HEALTH</div>
+        <div class="title">Ebola Cases Pass 12,000 Amid Conflict</div>
+        <p class="body">Cumulative cases in the Democratic Republic of Congo crossed 12,000 as regional fighting continues to block clinics and humanitarian aid.</p>
+      </div>
+      <div class="stat teal">12,000+ CUMULATIVE CASES</div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="tag slate">● DIPLOMACY · OBITUARY</div>
+        <div class="title">Strobe Talbott Dies at 80</div>
+        <p class="body">Tributes poured in for the former U.S. Deputy Secretary of State, Brookings president, and longtime arms-control and Russia envoy.</p>
+      </div>
+      <div class="stat slate">1946 – 2026</div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <span>SIX REGIONS · SECURITY · ECONOMY · TRADE · HEALTH · DIPLOMACY</span>
+    <span>27 NOVEMBER 2026 EDITION</span>
+  </footer>
+</body>
+</html>
